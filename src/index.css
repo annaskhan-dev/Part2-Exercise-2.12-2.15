@@ -1,0 +1,18 @@
+.notification {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 2px solid;
+  font-size: 16px;
+}
+
+.success {
+  color: green;
+  border-color: green;
+  background-color: #eaffea;
+}
+
+.error {
+  color: red;
+  border-color: red;
+  background-color: #ffeaea;
+}

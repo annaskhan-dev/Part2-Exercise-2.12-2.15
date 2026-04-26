@@ -1,0 +1,15 @@
+{
+  "people": [
+    {
+      "name": "annas",
+      "number": "123",
+      "id": "IrLTuErfrh8"
+    },
+    {
+      "name": "annas",
+      "number": "123'",
+      "id": "QzKiocZxLnI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
